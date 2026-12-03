@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SocialSphere — MERN Social Media App
 
 A full-stack social media app built with MongoDB, Express, React and Node (TypeScript throughout).
@@ -116,3 +117,6 @@ All routes are under `/api/v1`:
 - `comments` — create, list, delete
 - `likes` — toggle like, list likers
 - `chats` — get/create conversation, send message, messages, mark seen, conversations
+=======
+# SocialS
+>>>>>>> 9961260cd6880ebe2880aad932c008751bcb0119
